@@ -78,3 +78,5 @@ Before any of this:
   (003 was optional).
 - If you correct data by hand in Supabase, the rules from migration 006 may refuse it. The note at the
   top of `006_database_rules.sql` shows how to switch one off for a moment.
+
+this is a sample text
